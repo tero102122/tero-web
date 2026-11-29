@@ -14,6 +14,7 @@ rico-safari-salon/index.html       Rico's Safari Salon
 rico-safari-salon/privacy/         Rico's Safari Salon privacy policy
 rico-safari-salon/support/         Rico's Safari Salon support page (the App Store "Support URL")
 app-ads.txt                        AdMob seller file
+CNAME                              Custom domain for GitHub Pages (teroteroterotero.com)
 ```
 
 ## Adding store links
@@ -30,10 +31,16 @@ into a normal working button. No other change is needed. To drop a store, delete
 
 ## Privacy policy URLs (for Play Console)
 
-Replace `USER.github.io/REPO` with your Pages address:
+The site is served at **https://teroteroterotero.com** (custom domain set in Settings → Pages; the `CNAME`
+file holds it, DNS is on Cloudflare).
 
-- `https://USER.github.io/REPO/tero/privacy/`
-- `https://USER.github.io/REPO/terrifico/privacy/`
-- `https://USER.github.io/REPO/rico-safari-salon/privacy/`
+| Game | Privacy policy | Support |
+|---|---|---|
+| Tero | `https://teroteroterotero.com/tero/privacy/` | `https://teroteroterotero.com/tero/support/` |
+| Terrifico | `https://teroteroterotero.com/terrifico/privacy/` | `https://teroteroterotero.com/terrifico/support/` |
+| Rico's Safari Salon | `https://teroteroterotero.com/rico-safari-salon/privacy/` | `https://teroteroterotero.com/rico-safari-salon/support/` |
+
+Set the store listings' developer website to `https://teroteroterotero.com` so AdMob finds
+`https://teroteroterotero.com/app-ads.txt`.
 
 The policies are copies of the ones in each game folder. If you edit a policy, update both copies.
