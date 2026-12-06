@@ -68,8 +68,14 @@
   .card p { margin: 0; font-size: .95rem; }
   .card .go { margin-top: 10px; display: inline-block; font-weight: 700; font-size: .9rem; }
 
-  .card.tero { background: #161236; border: 1px solid #2a2550; }
-  .card.tero h3 { color: #fff; } .card.tero p { color: var(--muted); } .card.tero .go { color: var(--cyan); }
+  .card.tero {
+    background: linear-gradient(180deg, #2a2266 0%, #1f1a4d 100%);
+    border: 1px solid rgba(77,243,255,.45);
+    box-shadow: 0 10px 30px rgba(0,0,0,.35), 0 0 28px rgba(77,243,255,.18);
+  }
+  .card.tero:hover, .card.tero:focus-visible { box-shadow: 0 18px 40px rgba(0,0,0,.45), 0 0 36px rgba(77,243,255,.28); }
+  .card.tero .art { border-bottom: 1px solid rgba(77,243,255,.25); }
+  .card.tero h3 { color: #fff; } .card.tero p { color: #c4c4e0; } .card.tero .go { color: var(--cyan); }
 
   .card.terrifico { background: #fff; color: #26304a; font-family: "Trebuchet MS", "Segoe UI", Roboto, sans-serif; }
   .card.terrifico h3 { font-weight: 800; } .card.terrifico p { color: #5b6784; } .card.terrifico .go { color: #e2603d; }
